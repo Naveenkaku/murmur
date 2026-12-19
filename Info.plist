@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleName</key><string>Murmur</string>
+  <key>CFBundleDisplayName</key><string>Murmur</string>
+  <key>CFBundleIdentifier</key><string>app.murmur.dictation</string>
+  <key>CFBundleExecutable</key><string>Murmur</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>CFBundleShortVersionString</key><string>1.0</string>
+  <key>CFBundleVersion</key><string>1</string>
+  <key>LSMinimumSystemVersion</key><string>13.0</string>
+  <key>LSUIElement</key><true/>
+  <key>NSHighResolutionCapable</key><true/>
+  <key>NSHumanReadableCopyright</key><string>Just a Mac port of Voxa by Ben c Studio (github.com/bennettc1213/voxa), live-coded with AI.</string>
+  <key>NSMicrophoneUsageDescription</key><string>Murmur listens while you hold your talk key, then turns your speech into text.</string>
+  <key>NSAppleEventsUsageDescription</key><string>Murmur pastes your dictated text into the app you are using.</string>
+</dict>
+</plist>
